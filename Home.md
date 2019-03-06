@@ -17,7 +17,6 @@ Jan Beutel, Roman Trüb, Reto Da Forno, Markus Wegmann, Tonio Gsell, Romain Jaco
   - CC430
   - SX1262
 - [Terminology](/tec/research/dpp/wiki/wikis/Terminology)
-
 - [SX126x LoRa ComBoard Pin Mapping & Pin Configuration](/tec/research/dpp/wiki/wikis/DPP2LoRaGPIO)
 
 ## How To's
