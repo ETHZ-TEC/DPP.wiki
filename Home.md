@@ -16,6 +16,8 @@ Jan Beutel, Roman Trüb, Reto Da Forno, Markus Wegmann, Tonio Gsell, Romain Jaco
   - DevBoard
   - CC430
   - SX1262
+https://github.com/ETHZ-TEC/LWB-Baseline
+https://github.com/ETHZ-TEC/LWB
 - [Terminology](/tec/research/dpp/wiki/wikis/Terminology)
 - [SX126x LoRa ComBoard Pin Mapping & Pin Configuration](/tec/research/dpp/wiki/wikis/DPP2LoRaGPIO)
 
