@@ -10,23 +10,16 @@ Jan Beutel, Roman Trüb, Reto Da Forno, Markus Wegmann, Tonio Gsell, Romain Jaco
 
 
 ## General DPP Information
-- The BOLT Software https://github.com/ETHZ-TEC/BOLT
+- [BOLT](https://bolt.ethz.ch) ([software](https://github.com/ETHZ-TEC/BOLT))
 - DPP rev1 hardware
-- DPP2
+- DPP2 ([Quickstart Guide](link))
   - DevBoard
-  - CC430
-  - SX1262
-https://github.com/ETHZ-TEC/LWB-Baseline
-https://github.com/ETHZ-TEC/LWB
-- [Terminology](/tec/research/dpp/wiki/wikis/Terminology)
-- [SX126x LoRa ComBoard Pin Mapping & Pin Configuration](/tec/research/dpp/wiki/wikis/DPP2LoRaGPIO)
+  - CC430 (software: [LWB](https://github.com/ETHZ-TEC/LWB), [LWB baseline](https://github.com/ETHZ-TEC/LWB-Baseline))
+  - [SX1262](./DPP2Lora)
+- [Terminology](./Terminology)
 
 ## How To's
 - [Get started with the SX126x LoRa ComBoard](/tec/research/dpp/wiki/wikis/DPP2LoRa)
 - [Compile code for and program the CC430](/tec/research/dpp/wiki/wikis/CC430program)
 - [Get the serial (UART) output](/tec/research/dpp/wiki/wikis/SerialOutput)
 - [Run a test on FlockLab](/tec/research/dpp/wiki/wikis/Flocklab)
-
-## Misc
-- [SX126x LoRa ComBoard specs](/tec/research/dpp/wiki/wikis/LoRaComBoard)
-- [Photos of the DPP hardware](/tec/research/dpp/wiki/wikis/dpp-photos)
