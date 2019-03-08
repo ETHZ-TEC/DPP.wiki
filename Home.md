@@ -14,8 +14,8 @@ Jan Beutel, Roman Trüb, Reto Da Forno, Markus Wegmann, Tonio Gsell, Romain Jaco
 - DPP rev1 hardware
 - DPP2 ([Quickstart Guide](link))
   - DevBoard
-  - CC430 (software: [LWB](https://github.com/ETHZ-TEC/LWB), [LWB baseline](https://github.com/ETHZ-TEC/LWB-Baseline))
-  - [SX1262](./DPP2Lora)
+  - CC430 ComBoard (software: [LWB](https://github.com/ETHZ-TEC/LWB), [LWB baseline](https://github.com/ETHZ-TEC/LWB-Baseline))
+  - [SX1262 ComBoard](./DPP2Lora)
 - [Terminology](./Terminology)
 
 ## How To's
