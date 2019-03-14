@@ -18,7 +18,3 @@ Jan Beutel, Roman Trüb, Reto Da Forno, Markus Wegmann, Tonio Gsell, Romain Jaco
   - [SX1262 ComBoard](./DPP2Lora)
 - [Terminology](./Terminology)
 
-## How To's
-- [Get started with the SX126x LoRa ComBoard](/tec/research/dpp/wiki/wikis/DPP2LoRa)
-- [Get the serial (UART) output](/tec/research/dpp/wiki/wikis/SerialOutput)
-- [Run a test on FlockLab](https://gitlab.ethz.ch/tec/public/flocklab/wikis/home)
