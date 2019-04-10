@@ -33,3 +33,6 @@ Both ComBoards (CC430 and SX1262) are available on the [FlockLab Testbed](https:
 * [Publications](Publications)
 * [How to Cite DPP](./Cite)
 
+## About Us
+* [Contact](./Contact)
+
