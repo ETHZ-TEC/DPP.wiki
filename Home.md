@@ -16,7 +16,7 @@ are mapped onto two different physically separated processing elements (usually 
 ## General DPP Information
 * [Publications](Publications)
 * [BOLT Software](https://github.com/ETHZ-TEC/BOLT) (Github)
-* [DPP2 Quickstart Guide](TODO)
+* [Docs](https://gitlab.ethz.ch/tec/public/dpp/tree/master/docs)
 * Implementations
   * DevBoard (APP)
   * [CC430 ComBoard](./DPP2CC430) (COM)
