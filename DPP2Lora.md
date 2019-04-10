@@ -12,6 +12,11 @@
 The PCB design can be found [here](link).  
 
 
+## Example Code
+
+Basic code examples can be found in our [repository](https://gitlab.ethz.ch/tec/public/dpp/tree/master/software/com/stm32l4_sx1262).
+
+
 ## Pin mapping (STM32L433)
 
 | GPIO | Name      | Mapping/Function on DevBoard                | Mapping/Function on FlockLab       |
