@@ -2,6 +2,10 @@
 
 ![dpp_cc430_comboard](uploads/6f25735daf8c6f089f76acfbfb5441ff/dpp_cc430_comboard.jpg)
 
+## Documentation
+
+User Guide: https://gitlab.ethz.ch/tec/public/dpp/blob/master/docs/dpp2_user_guide.pdf
+
 ## Software
 
 *  [LWB](https://github.com/ETHZ-TEC/LWB)
