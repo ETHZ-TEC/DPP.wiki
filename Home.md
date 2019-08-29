@@ -23,7 +23,7 @@ are mapped onto two different physically separated processing elements (usually 
 |-------------|----------|----------------|---------|
 | DevBoard    | APP      | [Specifications](Application/DevBoard) | A low-power development board based on a MSP432. |
 | BaseBoard   | APP      | [Specifications](Application/BaseBoard) | A multi-sensor board based on the Toradex Colibri SOM family. |
-| Geophone    | APP      | [Specifications](Application/Geophone) | A low-power geophone board base on a MSP432. |
+| Geophone    | APP      | [Specifications](Application/Geophone) | A low-power geophone board based on a MSP432. |
 | BOLT MSP430 | BOLT     | [Software](https://github.com/ETHZ-TEC/BOLT) | The asynchronous processor interconnect based on a MSP430. |
 | CC430 [^1]  | COM+BOLT | [Specifications](Communication/DPP2CC430) | A low-power communication board based on a CC430. |
 | SX126x [^1] | COM+BOLT | [Specifications](Communication/DPP2LoRa) | A low-power communication board based on a SX126x. |
