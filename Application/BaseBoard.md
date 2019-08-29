@@ -29,7 +29,7 @@ The BaseBoard is a DPP Application platform based on the Colibri Arm System on M
   * Break-out header (e.g. I2C, SPI, UART, GPIOs, PPS, ...)
   * Wide input power range (4.5V - 36V)
   * Industrial temperature grade (-40ºC to +85ºC)
-  * Fits into a "small" weatherproof [Bopla](https://www.bopla.de/en/enclosure-technology/product/euromas-aluminium-euromas-f05/euromas-aluminium-enclosures/a-118.html) enclosure (160x100x80mm, IP66)
+  * Fits into a *small* weatherproof [Bopla](https://www.bopla.de/en/enclosure-technology/product/euromas-aluminium-euromas-f05/euromas-aluminium-enclosures/a-118.html) enclosure (160x100x80mm, IP66)
 
 ### Power Consumption
 
