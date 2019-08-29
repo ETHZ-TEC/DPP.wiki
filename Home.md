@@ -15,13 +15,13 @@ are mapped onto two different physically separated processing elements (usually 
 
 ### General DPP Information
 * [Docs](https://gitlab.ethz.ch/tec/public/dpp/tree/master/docs)
-* [BOLT](./BOLT)
-* [Terminology](./Terminology)
+* [BOLT](BOLT)
+* [Terminology](Terminology)
 
 ### Implementations
-* [DevBoard](./DevBoard) (APP)
-* [CC430 ComBoard](./DPP2CC430) (COM)
-* [SX1262 ComBoard](./DPP2Lora) (COM)
+* [DevBoard](Application/DevBoard) (APP)
+* [CC430 ComBoard](Communication/DPP2CC430) (COM)
+* [SX1262 ComBoard](Communication/DPP2Lora) (COM)
 * [BOLT Software](https://github.com/ETHZ-TEC/BOLT) (BOLT)
 
 Both ComBoards (CC430 and SX1262) are available on the [FlockLab Testbed](https://gitlab.ethz.ch/tec/public/flocklab/wikis/home). 
@@ -31,8 +31,8 @@ Both ComBoards (CC430 and SX1262) are available on the [FlockLab Testbed](https:
 
 ### Publications
 * [Publications](Publications)
-* [How to Cite DPP](./Cite)
+* [How to Cite DPP](Cite)
 
 ### About Us
-* [Contact](./Contact)
+* [Contact](Contact)
 
