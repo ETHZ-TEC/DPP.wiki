@@ -18,13 +18,18 @@ are mapped onto two different physically separated processing elements (usually 
 * [BOLT](BOLT)
 * [Terminology](Terminology)
 
-### Implementations
-* [DevBoard](Application/DevBoard) (APP)
-* [CC430 ComBoard](Communication/DPP2CC430) (COM)
-* [SX1262 ComBoard](Communication/DPP2Lora) (COM)
-* [BOLT Software](https://github.com/ETHZ-TEC/BOLT) (BOLT)
+## Implementations
+| Platform    | Type     | Documentation  | Comment |
+|-------------|----------|----------------|---------|
+| DevBoard    | APP      | [Specifications](Application/DevBoard) | A low-power development board based on a MSP432. |
+| BaseBoard   | APP      | [Specifications](Application/BaseBoard) | A multi-sensor board based on the Toradex Colibri SOM family. |
+| Geophone    | APP      | [Specifications](Application/Geophone) | A low-power geophone board base on a MSP432. |
+| BOLT MSP430 | BOLT     | [Software](https://github.com/ETHZ-TEC/BOLT) | The asynchronous processor interconnect based on a MSP430. |
+| CC430 [^1]  | COM+BOLT | [Specifications](Communication/DPP2CC430) | A low-power communication board based on a CC430. |
+| SX126x [^1] | COM+BOLT | [Specifications](Communication/DPP2LoRa) | A low-power communication board based on a SX126x. |
+| nRF5 [^1]   | COM+BOLT | *TBA* | A low-power communication board based on a nRF52840. |
 
-Both ComBoards (CC430 and SX1262) are available on the [FlockLab Testbed](https://gitlab.ethz.ch/tec/public/flocklab/wikis/home). 
+[^1]: All COM boards (CC430, SX1262 and nRF5) are available on the [FlockLab Testbed](https://gitlab.ethz.ch/tec/public/flocklab/wikis/home). 
 
 ### Software
 * [Low-power Wireless Bus (LWB)](https://github.com/ETHZ-TEC/LWB): Can be used with the CC430 ComBoard on the [FlockLab Testbed](https://gitlab.ethz.ch/tec/public/flocklab/wikis/home). 
