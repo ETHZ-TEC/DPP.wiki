@@ -3,7 +3,7 @@
 
 
 ## Hardware components
-*  **COM Processor**: Nordic Semiconductor nRF52840 ARM Cortex M4F microcontroller ([datasheet](https://www.nordicsemi.com/media/Software-and-other-downloads/Product-Briefs/nRF52840-SoC-product-brief.pdf), [ref. manual](https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.1.pdf))
+*  **COM Processor**: Nordic Semiconductor nRF52840 ARM Cortex M4F microcontroller ([datasheet](https://www.nordicsemi.com/-/media/Software-and-other-downloads/Product-Briefs/nRF52840-SoC-product-brief.pdf), [ref. manual](https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.1.pdf))
 * **Module**: Rigado BMD-340 with integrated 2.4GHz transceiver ([datasheet](https://www.u-blox.com/sites/default/files/BMD-340_DataSheet_%28UBX-19033353%29.pdf))
 *  **BOLT**: TI MSP430FR5969 MCU ([BOLT](https://tec.ee.ethz.ch/research/networked-embedded-systems/bolt.html))
 
