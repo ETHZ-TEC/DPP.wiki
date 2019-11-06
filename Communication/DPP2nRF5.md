@@ -1,6 +1,6 @@
 # DPP2 nRF52840 ComBoard Specs
 
-
+<img src="uploads/67a92727990c3e2c8240a94bb63a3ec0/dpp2_nrf52.png" width="35%" />
 
 ## Hardware components
 *  **COM Processor**: Nordic Semiconductor nRF52840 ARM Cortex M4F microcontroller ([datasheet](https://www.nordicsemi.com/-/media/Software-and-other-downloads/Product-Briefs/nRF52840-SoC-product-brief.pdf), [ref. manual](https://infocenter.nordicsemi.com/pdf/nRF52840_PS_v1.1.pdf))
