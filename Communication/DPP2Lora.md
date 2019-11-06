@@ -9,7 +9,7 @@
 *  RF shield
 *  optional 32MHz TCXO (not installed)
 
-The PCB design can be found [here](https://gitlab.ethz.ch/tec/public/dpp/blob/master/hardware/dpp2_sx1262/DPP2_ComBoard_SX1262_LoRa.pdf).  
+[Schematics (PCB design)](https://gitlab.ethz.ch/tec/public/dpp/blob/master/hardware/dpp2_sx1262/DPP2_ComBoard_SX1262_LoRa.pdf)  
 
 
 ## Example Code
