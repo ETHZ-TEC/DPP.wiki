@@ -3,11 +3,16 @@
 <img src="uploads/870ef7ee5c890830bc4797772bd26627/dpp2_lora.jpg" width="35%" />
 
 ## Hardware components
-*  **COM Processor**: STM32L433CCU6 ARM Cortex M4 microcontroller ([datasheet](https://www.st.com/resource/en/datasheet/stm32l433cc.pdf), [ref. manual](https://www.st.com/resource/en/reference_manual/dm00151940.pdf))
-*  **Radio Chip**: Semtech SX1262 868MHz LoRa transceiver, up to +22dBm ([datasheet](https://www.semtech.com/products/wireless-rf/lora-transceivers/sx1262))
-*  **BOLT**: TI MSP430FR5969 MCU ([BOLT](https://tec.ee.ethz.ch/research/networked-embedded-systems/bolt.html))
-*  RF shield
-*  optional 32MHz TCXO (not installed)
+* **COM Processor**: STM32L433CCU6 ARM Cortex M4 microcontroller ([datasheet](https://www.st.com/resource/en/datasheet/stm32l433cc.pdf), [ref. manual](https://www.st.com/resource/en/reference_manual/dm00151940.pdf))
+* **Radio Chip**: Semtech SX1262 868 MHz LoRa transceiver, up to +22 dBm ([datasheet](https://www.semtech.com/products/wireless-rf/lora-transceivers/sx1262))
+* **BOLT**: TI MSP430FR5969 MCU ([BOLT](https://tec.ee.ethz.ch/research/networked-embedded-systems/bolt.html))
+* RF shield
+* COM processor oscillators: 
+  * HFXT: 12 MHz
+  * LFXT: 32.768 kHz
+* Radio oscillator:
+  * default: 32 MHz XT
+  * optional 32 MHz TCXO (not installed)
 
 [Schematics (PCB design)](https://gitlab.ethz.ch/tec/public/dpp/blob/master/hardware/dpp2_sx1262/DPP2_ComBoard_SX1262_LoRa.pdf)  
 
@@ -18,7 +23,7 @@ Basic code examples can be found in our [repository](https://gitlab.ethz.ch/tec/
 
 ## Power profiling
 
-**DevBoard:** Notice that when using this ComBoard together with the [DPP DevBoard](https://gitlab.ethz.ch/tec/research/dpp/hardware/pcb/app_devboard), `BOLT_VCC` (VCC Select Pin 6) and `COM_VCC` (VCC Select Pin 8) are connected on the board. Therefore, for power measurements of the ComBoard, _both_ jumpers must be disconnected.
+**DevBoard:** Notice that when using this ComBoard together with the [DPP DevBoard](https://gitlab.ethz.ch/tec/research/dpp/hardware/pcb/app_devboard), `BOLT_VCC` (VCC Select Pin 6) and `COM_VCC` (VCC Select Pin 8) are connected on the ComBoard. Therefore, for power measurements of the ComBoard, _both_ jumpers (`C` and `B`) must be disconnected.
 
 **FlockLab:** The boards that are available as targets on FlockLab (`DPP2LoRa` and `DPP2LoRaHG`) have the resistor `R200` (see [schematic](https://gitlab.ethz.ch/tec/research/dpp/hardware/pcb/com_lora/blob/master/outputs/DPP2_ComBoard_LoRa_rev_1.PDF)) placed with a 220 Ohm part (measured on a single board). Therefore, it is essential that Pin _PB.3_ is not left floating, as this can lead to significant observable leakage currents up to 50mA. 
 
