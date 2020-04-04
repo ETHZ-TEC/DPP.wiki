@@ -4,7 +4,9 @@
 
 ## Hardware components
 * **COM Processor**: STM32L433CCU6 ARM Cortex M4 microcontroller ([datasheet](https://www.st.com/resource/en/datasheet/stm32l433cc.pdf), [ref. manual](https://www.st.com/resource/en/reference_manual/dm00151940.pdf))
-* **Radio Chip**: Semtech SX1262 868 MHz LoRa transceiver, up to +22 dBm ([datasheet](https://www.semtech.com/products/wireless-rf/lora-transceivers/sx1262))
+  * Flash memory: 256 KB
+* **Radio Chip**: Semtech SX1262 868 MHz LoRa transceiver ([datasheet](https://www.semtech.com/products/wireless-rf/lora-transceivers/sx1262))
+  * Tx Power: up to +22 dBm
 * **BOLT**: TI MSP430FR5969 MCU ([BOLT](https://tec.ee.ethz.ch/research/networked-embedded-systems/bolt.html))
 * RF shield
 * COM processor oscillators: 
