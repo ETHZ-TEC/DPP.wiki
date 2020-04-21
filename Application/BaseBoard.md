@@ -2,6 +2,8 @@
 
 ![baseboard-ng_3d_model_v0.1.8](uploads/5b337831b39d0837a63fbd0b1b50644d/baseboard-ng_3d_model_v0.1.8.png)
 
+![baseboard_3_small](uploads/5a6a5b0186d7f207b33b93fefa340a7f/baseboard_3_small.png)
+
 ## Summary
 
 The BaseBoard is a DPP Application platform based on the Colibri Arm System on Module (SoM) family from Toradex. It enables to run a full-fledged Linux distribution, direct integration/usage of all DPP Communication boards and integrates a multitude of sensors. It has been designed to facilitate low-power operating modes.
