@@ -1,6 +1,6 @@
 # DPP Geophone (Application)
 
-![picture_gpp200](uploads/5ca0f53b493b1cbb5fc7f01bb4d14ac1/picture_gpp200.JPG)
+![picture_gpp200](uploads/5a70cd97abab659896692f94a39200df/picture_gpp200.JPG)
 
 ## Summary
 
