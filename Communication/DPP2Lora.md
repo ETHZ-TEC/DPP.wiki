@@ -52,11 +52,11 @@ Basic code examples can be found in our [repository](https://gitlab.ethz.ch/tec/
 | PA0  | COM_IND, BOLT input queue indicator     | Input                         |
 | PA1  | Unused                                  | Analog                        |
 | PA2  | Unused (test point)                     | Analog                        |
-| PA3  | COM_TREQ, BOLT time request line        | Input                         |
+| PA3  | COM_TREQ, BOLT time request line        | Input with pulldown                        |
 | PA4  | APP_IND, BOLT output queue indicator    | Input                         |
-| PA5  | COM_SCK, BOLT SPI serial clock          | Module function or output low |
-| PA6  | COM_MISO, BOLT SPI master input         | Module function or output low |
-| PA7  | COM_MOSI, BOLT SPI master output        | Module function or output low |
+| PA5  | COM_SCK, BOLT SPI serial clock          | Module function (on FlockLab: output low) |
+| PA6  | COM_MISO, BOLT SPI master input         | Module function (on FlockLab: output low) |
+| PA7  | COM_MOSI, BOLT SPI master output        | Module function (on FlockLab: output low) |
 | PA8  | RF_RST, SX1262 radio reset line         |                               |
 | PA9  | COM_TXD, UART transmit                  | Module function               |
 | PA10 | COM_RXD, UART receive                   | Module function               |
@@ -65,7 +65,7 @@ Basic code examples can be found in our [repository](https://gitlab.ethz.ch/tec/
 | PA13 | COM_PROG2, GPIO pin or SWDIO            | -                             |
 | PA14 | COM_PROG, SWCLK                         | -                             |
 | PA15 | RF_DIO1, SX1262 radio DIO1 pin          | Input                         |
-| PB0  | COM_ACK, BOLT acknowledgement line      | Input                         |
+| PB0  | COM_ACK, BOLT acknowledgement line      | Input (on FlockLab: with pulldown) |
 | PB1  | COM_REQ, BOLT request line              | Output low                    |
 | PB2  | COM_MODE, BOLT mode select              | Output                        |
 | PB3  | COM_GPIO2, GPIO pin or SWO              | on Flocklab: Input!           |
