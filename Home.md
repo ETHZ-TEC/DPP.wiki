@@ -38,11 +38,6 @@ are mapped onto two different physically separated processing elements (usually 
 
 <br />
 
-## Software
-* [Low-power Wireless Bus (LWB)](https://github.com/ETHZ-TEC/LWB): Can be used with the CC430 ComBoard on the [FlockLab Testbed](https://gitlab.ethz.ch/tec/public/flocklab/wikis/home). 
-
-<br />
-
 ## How-To
 
 * [Access serial output (UART) of the DPP2 ComBoard (on DevBoard)](Misc/SerialOutput)
