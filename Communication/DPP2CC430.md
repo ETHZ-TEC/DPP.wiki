@@ -8,9 +8,8 @@ User Guide: https://gitlab.ethz.ch/tec/public/dpp/blob/master/docs/dpp2_user_gui
 
 ## Software
 
-*  [LWB](https://github.com/ETHZ-TEC/LWB)
+*  [Low-power Wireless Bus (LWB)](https://github.com/ETHZ-TEC/LWB)
 *  [LWB baseline](https://github.com/ETHZ-TEC/LWB-Baseline)
-
 
 ## Compile and program
 
