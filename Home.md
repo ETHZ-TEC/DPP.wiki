@@ -15,7 +15,6 @@ are mapped onto two different physically separated processing elements (usually 
 
 ### General DPP Information
 * [Docs](https://gitlab.ethz.ch/tec/public/dpp/tree/master/docs)
-* [BOLT](BOLT)
 * [Terminology](Terminology)
 
 ## Implementations
@@ -42,4 +41,3 @@ are mapped onto two different physically separated processing elements (usually 
 
 ### About Us
 * [Contact](Contact)
-
