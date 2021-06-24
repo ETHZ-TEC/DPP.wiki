@@ -2,6 +2,8 @@
 
 Welcome to the Dual Processor Platform Wiki, your information source for building, configuring, using and extending the DPP wireless sensor network platform.
 
+<br />
+
 ## Dual Processor Platform
 <img src="uploads/51d80e2aa1a14afbb3364a9c2afe4840/dpp2_concept.png" width="50%" />
 
@@ -16,6 +18,8 @@ are mapped onto two different physically separated processing elements (usually 
 ### General DPP Information
 * [Docs](https://gitlab.ethz.ch/tec/public/dpp/tree/master/docs)
 * [Terminology](Terminology)
+
+<br />
 
 ## Implementations
 | Platform    | Type         | DPP version | Photo | Documentation                                | Private [^2]                                                                      | Comment                                                          |
@@ -32,12 +36,25 @@ are mapped onto two different physically separated processing elements (usually 
 [^1]: Variants of all platforms (CC430, SX1262 and nRF5) are available on the [FlockLab Testbed](https://gitlab.ethz.ch/tec/public/flocklab/wikis/home). 
 [^2]: Internal documents. Available upon [request](Contact).
 
-### Software
+<br />
+
+## Software
 * [Low-power Wireless Bus (LWB)](https://github.com/ETHZ-TEC/LWB): Can be used with the CC430 ComBoard on the [FlockLab Testbed](https://gitlab.ethz.ch/tec/public/flocklab/wikis/home). 
 
-### Publications
+<br />
+
+## How-To
+
+* [Access serial output (UART) of the DPP2 ComBoard (on DevBoard)](Misc/SerialOutput)
+* [A guide to low-power modes](Misc/LowPowerModes)
+
+<br />
+
+## Publications
 * [Publications](Publications)
 * [How to Cite DPP](Cite)
 
-### About Us
+<br />
+
+## About Us
 * [Contact](Contact)
