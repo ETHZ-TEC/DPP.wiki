@@ -16,7 +16,7 @@ The Dual Processor Platform (DPP) is a novel architecture template for networked
 are mapped onto two different physically separated processing elements (usually low-power microcontrollers), allowing each to be optimized according to their individual requirements. BOLT decouples application and communication processors with respect to time, power and clock domains. BOLT supports asynchronous message passing with predictable timing characteristics, and therefore making it possible for the system designer to construct highly-customized platforms that are easier to design, implement, debug, and maintain.
 
 ### General DPP Information
-* [Docs](https://gitlab.ethz.ch/tec/public/dpp/tree/master/docs)
+* [Docs](https://gitlab.ethz.ch/tec/public/dpp/dpp/tree/master/docs)
 * [Terminology](Terminology)
 
 <br />

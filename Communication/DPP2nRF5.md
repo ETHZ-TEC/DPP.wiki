@@ -7,7 +7,7 @@
 * **Module**: Rigado BMD-340 with integrated 2.4GHz transceiver ([datasheet](https://www.u-blox.com/sites/default/files/BMD-340_DataSheet_%28UBX-19033353%29.pdf))
 *  **BOLT**: TI MSP430FR5969 MCU ([BOLT](https://tec.ee.ethz.ch/research/networked-embedded-systems/bolt.html))
 
-The PCB design can be found [here](https://gitlab.ethz.ch/tec/public/dpp/blob/master/hardware/dpp2_nrf5/DPP2_ComBoard_NRF52840.pdf).
+The PCB design can be found [here](https://gitlab.ethz.ch/tec/public/dpp/dpp/blob/master/hardware/dpp2_nrf5/DPP2_ComBoard_NRF52840.pdf).
 
 ## Acknowledgement
 

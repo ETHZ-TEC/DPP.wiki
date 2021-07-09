@@ -4,7 +4,7 @@
 
 ## Documentation
 
-User Guide: https://gitlab.ethz.ch/tec/public/dpp/blob/master/docs/dpp2_user_guide.pdf
+User Guide: https://gitlab.ethz.ch/tec/public/dpp/dpp/blob/master/docs/dpp2_user_guide.pdf
 
 ## Software
 
