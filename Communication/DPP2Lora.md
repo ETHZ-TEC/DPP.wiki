@@ -171,6 +171,3 @@ Before installing a DPP2 LoRa comboard on a FlockLab observer, the following pat
 3. Flash blink LED test application (see [above](#programming-the-mcu-flashing))
 4. Make sure [BOLT](BOLT) is flashed with default image.
 5. Make sure deepsleep image is flashed to APP processor on the DPP [DevBoard](Application/DevBoard/DevBoard)
-
-## Misc
-* [SX126x LoRa DevKit HowTo](LoraDevkit)
