@@ -161,7 +161,7 @@ Before installing a DPP2 LoRa comboard on a FlockLab observer, the following pat
 <br />
 
 ## Serial Output (UART)
-* For the use together with a DevBoard: see [DPP SerialOutput](SerialOutput) info. 
+* For the use together with a DevBoard: see [DPP SerialOutput](Misc/SerialOutput) info. 
 
 <br />
 
