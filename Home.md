@@ -33,7 +33,7 @@ are mapped onto two different physically separated processing elements (usually 
 | SX126x (LoRa) [^1] | COM+BOLT     | 2           | <img src="uploads/870ef7ee5c890830bc4797772bd26627/dpp2_lora.jpg" width=200px />     | [Specs / Info](Communication/DPP2LoRa)     |   | A low-power communication board based on a SX126x.               |
 | nRF5 [^1]   | COM+BOLT     | 2           | <img src="uploads/67a92727990c3e2c8240a94bb63a3ec0/dpp2_nrf52.png" width=180px />      | [Specifications](Communication/DPP2nRF5)     |                                                                                   | A low-power communication board based on a nRF52840.             |
 
-[^1]: Variants of all platforms (CC430, SX1262 and nRF5) are available on the [FlockLab Testbed](https://gitlab.ethz.ch/tec/public/flocklab/wikis/home). 
+[^1]: Variants of all platforms (CC430, SX1262 and nRF5) are available on the [FlockLab Testbed](https://gitlab.ethz.ch/tec/public/flocklab/wiki). 
 [^2]: Internal documents. Available upon [request](Contact).
 
 <br />
